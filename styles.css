@@ -1,0 +1,172 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+    background: #fff;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    position: sticky;
+    top: 0;
+    z-index: 10;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #54b14f;
+}
+
+nav a {
+    margin: 0 15px;
+    text-decoration: none;
+    font-size: 16px;
+    color: #333;
+}
+
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 60px;
+    background: linear-gradient(90deg, #fff6db, #ffeccb);
+}
+
+.hero-text h1 {
+    font-size: 48px;
+    margin: 0;
+}
+
+.hero img {
+    width: 40%;
+    border-radius: 12px;
+}
+
+.category-section {
+    margin-top: 50px;
+    display: flex;
+    justify-content: space-around;
+    padding: 40px;
+    background: #fff9e9;
+}
+
+.category-card {
+    width: 30%;
+    text-align: center;
+}
+
+.category-card img {
+    width: 100%;
+    border-radius: 12px;
+}
+
+
+.products {
+    padding: 40px;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.product-card {
+    background: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+
+.product-card img {
+    width: 100%;
+    border-radius: 8px;
+}
+
+
+footer {
+    background: #54b14f;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+}
+/* BUTTON STYLES */
+.btn {
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    display: inline-block;
+    transition: 0.3s;
+}
+
+.primary-btn {
+    background: #54b14f;
+    color: white;
+}
+
+.primary-btn:hover {
+    background: #3e8c39;
+}
+
+.secondary-btn {
+    background: white;
+    color: #54b14f;
+    border: 2px solid #54b14f;
+}
+
+.secondary-btn:hover {
+    background: #54b14f;
+    color: white;
+}
+
+.hero-buttons {
+    margin-top: 20px;
+}
+
+.hero-buttons a {
+    margin-right: 15px;
+}
+
+
+.nav-buttons {
+    display: flex;
+    gap: 15px;
+}
+
+.nav-btn {
+    padding: 10px 20px;
+    background: #ffffff;
+    border: 2px solid #54b14f;
+    border-radius: 20px;
+    text-decoration: none;
+    color: #54b14f;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+
+.nav-btn:hover {
+    background: #54b14f;
+    color: white;
+}
+
+.cat-btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 25px;
+    background: #54b14f;
+    color: #fff;
+    font-size: 18px;
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.cat-btn:hover {
+    background: #3d8a38;
+}
